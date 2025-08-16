@@ -6,5 +6,5 @@ def fim(jogador1, jogadorPC):
         print(f"O {jogador1} foi o vencedor!")
     elif jogador1.pontos < jogadorPC.pontos:
         print(f"O {jogadorPC} foi o vencedor")
-    else:
+    elif jogador1.pontos == jogadorPC.pontos:
         print(f"O {jogador1} e o {jogadorPC} empataram!")
